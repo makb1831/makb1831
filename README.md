@@ -1,31 +1,52 @@
 # Hi, I'm Muhammad Adnan
 
-**IT Student | Blogger | Aspiring Quantum Researcher**
+**Full-Stack Developer | Technical Writer | Quantum Computing & PQC Learner**
 
-Welcome to my GitHub! I'm currently pursuing a Bachelor's degree in Information Technology and actively building a foundation in modern computing disciplines — from programming and web development to quantum computing. I’m passionate about using technology to explore deep questions, solve real-world problems, and share knowledge through writing.
+I'm a full-stack developer from Jhang, Pakistan, working across web development, CMS-based platforms, SEO, and applied software projects. I enjoy building useful systems, improving technical workflows, and learning modern computing concepts deeply enough to explain and apply them.
 
-## About Me
+Alongside software development, I’m also exploring quantum computing and post-quantum cryptography as a serious growing interest. My Final Year Project focuses on a crypto-agile hybrid post-quantum cryptographic framework using Open Quantum Safe `liboqs` through the `liboqs-python` wrapper/bindings.
 
-I'm a dedicated learner who thrives at the intersection of technology, logic, and creativity. Outside of academics, I actively write for **[MAKB Tech](https://makbtech.com)** — a platform I’m developing to make technology accessible for everyone, whether you're a beginner or a fellow tech enthusiast. I believe in clean solutions, continuous iteration, and staying curious.
+## What I Work On
 
-## Technologies I’m Working With
+- Full-stack web applications and business systems
+- MERN stack development with React.js, Node.js, Express.js, and MongoDB
+- WordPress and Drupal-based websites
+- REST APIs, dashboards, authentication, and admin panels
+- SEO, technical content, and web performance basics
+- Quantum computing experiments with Qiskit and IBM Quantum
+- Post-quantum cryptography experiments using `liboqs` and `liboqs-python`
 
-- **Languages:**  
-  `C++`, `Python`, `HTML`, `CSS`, `JavaScript`
+## Technologies
 
-- **Frameworks & Tools:**  
-  `Qiskit`, `Linux (Pop!_OS)`, `Drupal 11`, `WordPress`, `Git`, `VS Code`
+**Languages**  
+`Python` `JavaScript` `C++` `HTML` `CSS`
 
-- **Focus Areas:**  
-  - Web Development (Frontend & CMS-based systems)  
-  - Quantum Computing (learning with Qiskit)  
-  - Algorithmic Thinking & Problem Solving
+**Full Stack**  
+`React.js` `Node.js` `Express.js` `MongoDB` `REST APIs`
 
-## Connect with Me
+**CMS & Web**  
+`WordPress` `Drupal` `SEO` `Responsive Design`
 
-- LinkedIn: [https://www.linkedin.com/in/makb183]
-- Personal Website: [makbtech.com](https://mkbtech.com)
+**Quantum & Cryptography**  
+`Qiskit` `IBM Quantum` `Qiskit Aer` `PennyLane` `liboqs` `liboqs-python` `Kyber / ML-KEM` `Dilithium / ML-DSA`
+
+**Tools**  
+`Git` `GitHub` `Linux` `VS Code`
+
+## Current Focus
+
+- Building production-ready full-stack applications
+- Improving backend development and API design skills
+- Strengthening Python and C++ for problem solving
+- Learning quantum computing through Qiskit and IBM Quantum
+- Exploring post-quantum cryptography and crypto-agile system design
+- Writing technical content and documentation
+
+## Connect
+
+- LinkedIn: [linkedin.com/in/makb183](https://www.linkedin.com/in/makb183)
+- GitHub: [github.com/makb1831](https://github.com/makb1831)
 
 ---
 
-Thanks for visiting — let’s build something great.
+Thanks for visiting. I'm always learning, building, and improving.
